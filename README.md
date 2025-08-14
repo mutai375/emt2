@@ -1,2 +1,2 @@
 # emt2
-used for mechatronic engineering revision
+used for mechatronic engineering revisions
